@@ -1,6 +1,6 @@
 # Calculadora Binário / Decimal
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Converte números entre **binário e decimal** (com ou sem parte fracionária) e ainda
